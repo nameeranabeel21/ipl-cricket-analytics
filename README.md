@@ -36,9 +36,9 @@
 - Differences like the chase advantage are small; with one dataset I treat them as patterns, not causes.
 
 
-Built from the CSV files in `results/tableau_data/`.
 
-## 7. How to run
+
+## 6. How to run
 ```
 pip install pandas numpy matplotlib
 python project5_ipl_analysis.py --matches matches.csv --deliveries deliveries.csv --out results
