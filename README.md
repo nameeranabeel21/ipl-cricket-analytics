@@ -15,11 +15,11 @@
 - Batter balls exclude wides; bowler stats exclude byes/leg-byes and non-bowler dismissals (run outs etc.). Players with fewer than 500 balls are left out of rankings.
 
 ## 3. Charts
-![Toss](results/charts/toss_by_decision.png)
-![Team win %](results/charts/team_win_pct.png)
-![Season trends](results/charts/season_trends.png)
-![Top players](results/charts/top_players.png)
-![Phase run rate](results/charts/phase_run_rate.png)
+![Toss](toss_by_decision.png)
+![Team win %](team_win_pct.png)
+![Season trends](season_trends.png)
+![Top players](top_players.png)
+![Phase run rate](phase_run_rate.png)
 
 ## 4. Key findings
 - **The toss alone gives no clear edge.** Toss winners won 50.8% of 1,090 matches (z = 0.55, not statistically significant).
