@@ -1,6 +1,6 @@
 # IPL Cricket Analytics (2008 to 2024)
 
-**Tools:** Python, pandas, matplotlib, SciPy-style z-tests (done with numpy), Tableau Public (dashboard)
+**Tools:** Python, pandas, matplotlib, SciPy-style z-tests (done with numpy)
 
 ## 1. Questions
 1. Does winning the toss help win the match?
